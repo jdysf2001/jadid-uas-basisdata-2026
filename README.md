@@ -200,3 +200,4 @@ docker-compose up -d
 http://nama-project.test
 ```
 
+# jadid-uas-basisdata-2026
